@@ -9,12 +9,29 @@ const config: Config = {
     theme: {
         extend: {
             colors: {
-                background: 'var(--background)',
-                foreground: 'var(--foreground)',
-                'violet-dark': {
-                    DEFAULT: '#0E001D',
-                    foreground: '#FFF',
+                // Fundo Profundo (Mais moderno que o preto puro)
+                background: '#0A0A0B',
+                foreground: '#F5F5F7',
+
+                // Cores de Destaque "Gamer Premium"
+                primary: {
+                    DEFAULT: '#00F0FF', // Cyan Elétrico (Chama atenção)
+                    dark: '#00B8CC',
+                    low: 'rgba(0, 240, 255, 0.1)', // Para fundos suaves
                 },
+
+                // Cores de Suporte Estilizadas
+                zinc: {
+                    900: '#121214', // Para Cards e Containers
+                    800: '#1C1C1F', // Para Bordas e inputs
+                },
+
+                // Toque de cor para alertas ou botões secundários
+                accent: '#FF0055', // Rosa Choque (Contraste perfeito com Cyan)
+            },
+            backgroundImage: {
+                'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
             },
         },
     },
