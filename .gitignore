@@ -36,3 +36,7 @@ yarn-error.log*
 # Misc
 .DS_Store
 *.pem
+
+# Notas pessoais do Marcio
+DATABASE_NOTES.md
+inventario.md

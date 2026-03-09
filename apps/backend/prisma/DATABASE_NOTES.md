@@ -86,3 +86,32 @@ git add DATABASE_STUDY.md
 git commit -m "docs: add database study guide"
 git push origin feat/database-study
 Deseja que eu te envie o conteúdo do arquivo seed.ts agora para você entender como esses notebooks "nascem" com essas especificações? Seria o próximo nível do seu estudo!
+
+
+🔑 Desvendando a DATABASE_URL
+Imagine que essa linha é um endereço de correio muito específico:
+
+postgresql://postgres:postgres@localhost:5433/gam3rstore
+
+postgresql://: Diz qual é o tipo de transporte (Caminhão, Avião ou, no nosso caso, o banco Postgres).
+
+postgres:postgres: É o Usuário e a Senha. Como se fosse o cadeado da caixa.
+
+localhost:5433: Diz em qual "casa" (seu computador) e em qual "janela" (porta 5433) o banco está ouvindo.
+
+/gam3rstore: É o nome da pasta específica dentro do banco onde guardamos os Legos da sua loja.
+
+
+📝 Sugestão para o seu DATABASE_NOTES.md
+Escreva isso lá para nunca mais esquecer:
+
+O Coração da Conexão:
+O arquivo schema.prisma é a planta da casa, mas o arquivo .env é a energia elétrica. Sem a DATABASE_URL correta, o Prisma Studio fica no escuro e não consegue mostrar nada. A porta 5433 é onde o meu Docker está "escutando" o banco.
+
+
+🎨 Desafio de Designer para seu Estudo
+Que tal deixar o visual mais profissional? No seu DATABASE_NOTES.md, anote esta ideia para praticar:
+
+Ícones Dinâmicos: Em vez de apenas o texto "Processador", você pode criar uma lógica que diz: se a chave for "processador", desenhe um ícone de chip.
+
+Destaque: Se a especificação for "garantia", coloque uma cor diferente (como o seu Emerald) para chamar a atenção do comprador.
