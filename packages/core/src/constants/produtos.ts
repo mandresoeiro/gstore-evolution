@@ -718,6 +718,31 @@ const produtos: Produto[] = [
             Armazenamento: '1TB SSD',
             peso: '4.05 kg',
         },
+    }, // <--- FINAL DO PS5
+    {
+        id: 29,
+        nome: 'Mouse Gamer Emerald Carbon Pro',
+        descricao:
+            'O mouse definitivo para alta performance, com sensor óptico de 26.000 DPI e acabamento em fibra de carbono legítima.',
+        marca: 'Gam3r',
+        modelo: 'EM-PRO-01',
+        imagem: 'https://firebasestorage.googleapis.com/v0/b/gstore-evolution-f283a.firebasestorage.app/o/Mouse-Gamer-EmeraldCarbon-Pr.png?alt=media&token=9dab132c-cd7b-47d3-91f5-42b19ccde415',
+        nota: 5.0,
+        videoReview: 'https://www.youtube.com/embed/exemplo',
+        tags: ['Carbon', 'Emerald', 'Pro'],
+        precoBase: 599.99,
+        precoPromocional: 449.90,
+        menorPreco: 399.00,
+        maiorPreco: 650.00,
+        precoMedio: 550.00,
+        especificacoes: {
+            destaque: 'Sensor 26K DPI',
+            Botões: '6 Programáveis',
+            Peso: '58g (Ultra Leve)',
+            Conexão: 'Wireless 2.4GHz / Bluetooth',
+            Sensor: 'PAW3395',
+            Iluminação: 'RGB Emerald Neon',
+        },
     },
 ]
 
